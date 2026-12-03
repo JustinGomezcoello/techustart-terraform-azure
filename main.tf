@@ -13,6 +13,7 @@ terraform {
 # 2. Proveedor (Provider)
 provider "azurerm" {
   features {}
+  skip_provider_registration = true
 }
 
 # 3. Grupo de Recursos
