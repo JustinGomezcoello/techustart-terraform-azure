@@ -1,0 +1,21 @@
+# Directorios y archivos locales de Terraform
+.terraform/
+.terraform.lock.hcl
+
+# Archivos de estado (contienen información sensible de infraestructura)
+*.tfstate
+*.tfstate.*
+
+# Archivos de variables con valores sensibles
+*.tfvars
+*.tfvars.json
+
+# Logs de crash
+crash.log
+crash.*.log
+
+# Llaves SSH privadas
+*.pem
+*.key
+id_rsa
+id_ed25519
